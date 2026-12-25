@@ -1,0 +1,3 @@
+name = "vpngate-home-k7x9q2"
+main = "worker.js"
+compatibility_date = "2026-07-08"
